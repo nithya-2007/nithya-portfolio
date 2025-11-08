@@ -1,0 +1,15 @@
+body{
+    background-color:rgb(185, 250, 250);
+    color: black;
+
+   
+}
+.container{
+    color:black;
+    width: auto;
+    margin:10px;
+    padding: 0px; 
+    text-align:left;
+    font-size: 30px;
+    
+}
